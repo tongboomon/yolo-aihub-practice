@@ -1,0 +1,6 @@
+path: datasets_merged
+train: images/train
+val: images/val
+
+nc: 11
+names: ['Base', 'Baseball_ball', 'Bat', 'Batter', 'Catcher', 'Fielder', 'Glove', 'Home_base', 'Pitcher', 'Runner', 'Umpire']
