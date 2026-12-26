@@ -1,0 +1,6 @@
+path: ./datasets
+train: images/train
+val: images/val
+
+nc: 15  # 터미널에 나온 숫자로 맞추기
+names: ['Base', 'Baseball_ball', 'Bat', 'Batter', 'Catcher', 'Fielder1', 'Fielder2', 'Glove', 'Home_base', 'Pitcher', 'Runner', 'Umpire1', 'Umpire2', 'Umpire3', 'Umpire4']  # 터미널에 나온 리스트 그대로 붙여넣기
